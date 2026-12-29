@@ -1,84 +1,102 @@
+<div align="center">
+
 # BUJINGWA LEAVERS 2026
 
-<p align="center">
-  <strong>Member Directory & Community Leadership Register</strong><br>
-  A simple, mobile-friendly directory for managing community members and their leadership roles.
-</p>
+### COMMUNITY MEMBERS REGISTER
 
-<p align="center">
-  <img alt="Project status" src="https://img.shields.io/badge/status-active-success?style=for-the-badge">
-  <img alt="Storage" src="https://img.shields.io/badge/storage-browser%20localStorage-blue?style=for-the-badge">
-  <img alt="Built with" src="https://img.shields.io/badge/built%20with-HTML%20%7C%20CSS%20%7C%20JavaScript-orange?style=for-the-badge">
-</p>
+**OFFICIAL COMMUNITY DIRECTORY & LEADERSHIP RECORD**
 
 ---
 
-## Overview
+</div>
 
-**BUJINGWA LEAVERS 2026** is a lightweight contact register for keeping community members' names, phone numbers, and leadership positions organized in one place.
+<table>
+  <tr>
+    <td><strong>MFUMO</strong></td>
+    <td>Daftari la Wanachama</td>
+    <td><strong>MWAKA</strong></td>
+    <td>2026</td>
+  </tr>
+  <tr>
+    <td><strong>MATUMIZI</strong></td>
+    <td colspan="3">Usimamizi wa taarifa za wanachama na ngazi za uongozi wa jamii.</td>
+  </tr>
+</table>
 
-## Features
+## 1. UTANGULIZI
 
-- Add, edit, and remove member records.
-- Assign a custom title and leadership level to each member.
-- Sort members by leadership hierarchy or alphabetically by name.
-- Search by member name, phone number, or title.
-- Export all saved contacts together as a **VCF** file.
-- Download a **JSON backup** of the member list.
-- Responsive layout for desktop and mobile screens.
-- No database or account setup required.
+**BUJINGWA LEAVERS 2026** ni mfumo wa kidijitali wa kuhifadhi na kupanga taarifa za wanachama wa jamii. Mfumo umeandaliwa kurahisisha usimamizi wa majina, namba za simu, vyeo na mpangilio wa uongozi.
 
-## Leadership order
+Muundo wake ni rahisi kutumia kupitia kompyuta au simu.
 
-The default sorting order is:
+## 2. HUDUMA ZA MFUMO
 
-1. Chairperson
-2. Deputy Chairperson
-3. Secretary
-4. Assistant Secretary
-5. Treasurer
-6. Committee / Other Leaders
-7. General Member
+| Na. | Huduma | Maelezo |
+|:---:|---|---|
+| 01 | Usajili wa mwanachama | Kuweka jina kamili na namba ya simu. |
+| 02 | Taarifa za uongozi | Kuweka cheo na ngazi ya uongozi. |
+| 03 | Uhariri wa taarifa | Kusasisha taarifa za mwanachama. |
+| 04 | Utafutaji | Kutafuta kwa jina, simu au cheo. |
+| 05 | Mpangilio wa orodha | Kupanga kwa ngazi za uongozi au alfabeti. |
+| 06 | Uhamishaji wa contacts | Kupakua orodha katika mfumo wa VCF. |
+| 07 | Nakala rudufu | Kupakua nakala ya taarifa katika JSON. |
 
-You can also enter a custom member title. The selected leadership level controls where that member appears when sorting by hierarchy.
+## 3. MUUNDO WA UONGOZI
 
-## Getting started
+Orodha ya wanachama inaweza kupangwa kwa kufuata ngazi zifuatazo:
 
-1. Open the [website repository](https://github.com/shao3252/BUJINGWA-LEAVERS-2026).
-2. Open the deployed site (when GitHub Pages is enabled for this repository).
-3. Enter the member's full name and phone number.
-4. Add their community title and choose their leadership level.
-5. Select **Hifadhi mwanachama** to save the record.
+| Kipaumbele | Nafasi |
+|:---:|---|
+| 1 | Mwenyekiti |
+| 2 | Makamu wa Mwenyekiti |
+| 3 | Katibu |
+| 4 | Katibu Msaidizi |
+| 5 | Mweka Hazina |
+| 6 | Kamati / Viongozi wengine |
+| 7 | Mwanachama |
 
-Use the search field to find members, or change the sorting option to organize the directory.
+Mtumiaji anaweza kuweka cheo maalumu kwa mwanachama. Ngazi iliyochaguliwa ndiyo hutumika kupanga nafasi yake kwenye orodha.
 
-## Data storage & privacy
+## 4. JINSI YA KUTUMIA
 
-Member records are stored in the browser's **Local Storage** on the device being used.
+1. Fungua ukurasa wa mfumo.
+2. Jaza jina kamili na namba ya simu ya mwanachama.
+3. Weka cheo chake na chagua ngazi ya uongozi.
+4. Bonyeza **Hifadhi mwanachama**.
+5. Tumia sehemu ya utafutaji au mpangilio kuona taarifa zinazohitajika.
 
-- Records are not automatically uploaded to a server.
-- Data does not automatically sync between different devices or browsers.
-- Clearing browser data may permanently remove saved records.
-- Download the JSON backup regularly and keep it somewhere safe.
-- The VCF export is intended for transferring contacts to a device's contacts app.
+## 5. UHIFADHI NA USALAMA WA TAARIFA
 
-**Important:** This is a local browser-based register, not a shared online database. If several community administrators need to see the same up-to-date member list, shared server-side storage would be needed in a future version.
+Mfumo wa sasa hutumia **Browser Local Storage** kuhifadhi taarifa ndani ya browser na kifaa kinachotumika.
 
-## Technology
+- Taarifa hazitumwi moja kwa moja kwenye server.
+- Taarifa hazisawazishwi kati ya vifaa au browser tofauti.
+- Kufuta data za browser kunaweza kusababisha kupotea kwa taarifa.
+- Inashauriwa kupakua nakala rudufu ya JSON mara kwa mara.
+- Faili la VCF linaweza kutumika kuhamisha contacts kwenda kwenye simu.
+
+> **TAARIFA MUHIMU:** Huu ni mfumo wa kuhifadhi taarifa kwenye kifaa husika. Si hifadhidata ya pamoja ya mtandaoni. Ili wasimamizi tofauti waweze kuona na kusasisha taarifa zilezile, mfumo utahitaji hifadhidata ya mtandaoni katika toleo lijalo.
+
+## 6. TEKNOLOJIA
 
 - HTML5
 - CSS3
-- Vanilla JavaScript
+- JavaScript
 - Browser Local Storage
-- VCF and JSON file export
+- VCF / JSON Export
 
-## Repository
+## 7. REPOSITORY YA MRADI
 
-[shao3252/BUJINGWA-LEAVERS-2026](https://github.com/shao3252/BUJINGWA-LEAVERS-2026)
+[**Fungua BUJINGWA LEAVERS 2026 kwenye GitHub**](https://github.com/shao3252/BUJINGWA-LEAVERS-2026)
 
 ---
 
-<p align="center">
-  <strong>BUJINGWA LEAVERS 2026</strong><br>
-  Organized members. Clear leadership. One community.
-</p>
+<div align="center">
+
+**BUJINGWA LEAVERS 2026**
+
+*Umoja • Uwajibikaji • Uongozi*
+
+<sub>Community Members Register | 2026</sub>
+
+</div>
