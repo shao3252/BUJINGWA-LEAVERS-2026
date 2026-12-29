@@ -22,27 +22,66 @@ footer{max-width:1180px;margin:auto;padding:0 24px 25px;color:var(--muted);font-
 </style>
 </head>
 <body>
-<div class="topline"></div>
-<header><div class="head"><div class="brand"><div class="mark">LO</div><div><b>LEADERSHIP ORGANIZER</b><small>Leadership &amp; Administration Workspace</small></div></div><div class="head-right">MFUMO WA KURATIBU UONGOZI<br><strong style="color:var(--green)">CONTROL PANEL</strong></div></div></header>
+<div class="app-shell">
+<aside class="sidebar">
+  <div class="side-brand"><div class="mark">LO</div><div><b>LEADERSHIP</b><small>ORGANIZER</small></div></div>
+  <div class="side-label">WORKSPACE</div>
+  <button class="side-link active" type="button"><span>▦</span> Dashboard</button>
+  <button class="side-link" type="button" data-open="directoryModal"><span>☷</span> Viongozi &amp; Wanachama</button>
+  <div class="side-label">MANAGEMENT</div>
+  <button class="side-link" type="button" data-open="memberModal"><span>＋</span> Sajili Mwanachama</button>
+  <button class="side-link" type="button" data-open="toolsModal"><span>⇩</span> Export &amp; Backup</button>
+  <div class="side-spacer"></div>
+  <div class="side-status"><i></i><span><b>System active</b><small>Local workspace</small></span></div>
+  <div class="side-foot">LEADERSHIP MANAGEMENT<br>WORKSPACE · 2026</div>
+</aside>
+<div class="app-main">
+<header><div class="head"><div class="mobile-brand"><div class="mark">LO</div><div><b>LEADERSHIP ORGANIZER</b><small>Management Workspace</small></div></div><div class="head-context"><span class="crumb">WORKSPACE <b>/</b> DASHBOARD</span><span class="head-pill"><i></i> Mfumo uko tayari</span></div></div></header>
 <main>
-<section class="welcome"><div><div class="eyebrow">ADMINISTRATION / OVERVIEW</div><h1>Leadership Dashboard</h1><p>Sehemu kuu ya kusimamia muundo wa uongozi, majukumu na taarifa za viongozi na wanachama.</p></div><div class="date-chip">● Mfumo uko tayari</div></section>
+<section class="welcome">
+  <div><div class="eyebrow">LEADERSHIP MANAGEMENT SYSTEM</div><h1>Dashboard</h1><p>Simamia muundo wa uongozi, majukumu na taarifa za viongozi katika sehemu moja.</p></div>
+  <button class="btn primary hero-btn" data-open="memberModal"><span>＋</span> Sajili kiongozi</button>
+</section>
 <section class="stats">
-<div class="stat"><small>JUMLA YA WANACHAMA</small><strong id="total">0</strong><em>Rekodi zote</em></div>
-<div class="stat"><small>VIONGOZI WAKUU</small><strong id="leaders">0</strong><em>Ngazi 1–5</em></div>
-<div class="stat"><small>WENGINE / KAMATI</small><strong id="committee">0</strong><em>Ngazi ya 6</em></div>
-<div class="stat"><small>WANACHAMA</small><strong id="members">0</strong><em>Ngazi ya kawaida</em></div>
+<div class="stat"><div class="stat-top"><small>JUMLA YA REKODI</small><span class="stat-icon">☷</span></div><strong id="total">0</strong><em>Viongozi na wanachama</em></div>
+<div class="stat"><div class="stat-top"><small>VIONGOZI WAKUU</small><span class="stat-icon green">♙</span></div><strong id="leaders">0</strong><em>Ngazi 1–5</em></div>
+<div class="stat"><div class="stat-top"><small>KAMATI</small><span class="stat-icon gold">◇</span></div><strong id="committee">0</strong><em>Viongozi wengine</em></div>
+<div class="stat"><div class="stat-top"><small>WANACHAMA</small><span class="stat-icon">♧</span></div><strong id="members">0</strong><em>Ngazi ya kawaida</em></div>
 </section>
 <section class="workspace">
-<div class="panel"><div class="panel-head"><div><h2>Muundo wa Uongozi</h2><div class="muted">Muhtasari wa nafasi na idadi ya waliopangiwa</div></div><button class="btn secondary" data-open="directoryModal">Orodha nzima</button></div><div class="hierarchy" id="hierarchy"></div></div>
-<div class="panel"><div class="panel-head"><div><h2>Quick Actions</h2><div class="muted">Chagua huduma unayotaka kufungua</div></div></div><div class="quick">
-<button class="action" data-open="memberModal"><span class="action-icon">＋</span><span><b>Ongeza kiongozi / mwanachama</b><small>Fungua fomu ya usajili</small></span><span class="chev">›</span></button>
-<button class="action" data-open="directoryModal"><span class="action-icon">☷</span><span><b>Simamia orodha</b><small>Tafuta, hariri au futa rekodi</small></span><span class="chev">›</span></button>
-<button class="action" data-open="toolsModal"><span class="action-icon">⇩</span><span><b>Export &amp; Backup</b><small>Pakua contacts au nakala rudufu</small></span><span class="chev">›</span></button>
-<button class="action" data-open="infoModal"><span class="action-icon">ⓘ</span><span><b>Maelezo ya mfumo</b><small>Jinsi taarifa zinavyohifadhiwa</small></span><span class="chev">›</span></button>
+<div class="panel hierarchy-panel"><div class="panel-head"><div><div class="section-kicker">ORGANIZATION STRUCTURE</div><h2>Muundo wa Uongozi</h2><div class="muted">Muhtasari wa nafasi na idadi ya waliopangiwa</div></div><button class="text-link" data-open="directoryModal">Angalia orodha <span>→</span></button></div><div class="hierarchy" id="hierarchy"></div></div>
+<div class="panel action-panel"><div class="panel-head"><div><div class="section-kicker">QUICK ACCESS</div><h2>Vitendo vya Haraka</h2><div class="muted">Huduma kuu za usimamizi</div></div></div><div class="quick">
+<button class="action" data-open="memberModal"><span class="action-icon">＋</span><span><b>Ongeza kiongozi</b><small>Sajili taarifa na cheo kipya</small></span><span class="chev">›</span></button>
+<button class="action" data-open="directoryModal"><span class="action-icon">☷</span><span><b>Orodha ya watu</b><small>Tafuta, hariri au futa rekodi</small></span><span class="chev">›</span></button>
+<button class="action" data-open="toolsModal"><span class="action-icon">⇩</span><span><b>Export &amp; Backup</b><small>Pakua au hifadhi taarifa zako</small></span><span class="chev">›</span></button>
+<button class="action" data-open="infoModal"><span class="action-icon">ⓘ</span><span><b>System information</b><small>Hifadhi na matumizi ya mfumo</small></span><span class="chev">›</span></button>
 </div></div>
 </section>
+<div class="dashboard-note"><span class="note-icon">✓</span><span><b>Workspace yako iko tayari.</b> Taarifa mpya utakazohifadhi zitaonekana kwenye muhtasari na orodha ya uongozi.</span></div>
 </main>
-<footer><span>LEADERSHIP ORGANIZER · MANAGEMENT WORKSPACE</span><span>Muundo wa uongozi na usimamizi wa taarifa</span></footer>
+<footer><span>LEADERSHIP ORGANIZER</span><span>Leadership &amp; Administration Workspace</span></footer>
+</div></div>
+<style>
+/* Refined application dashboard */
+body{background:#f4f6f9;color:#25364a}
+.app-shell{min-height:100vh;display:flex}
+.sidebar{width:244px;position:fixed;inset:0 auto 0 0;background:#102b46;color:#dce7f0;padding:25px 16px 18px;display:flex;flex-direction:column;z-index:5}
+.side-brand{display:flex;align-items:center;gap:12px;padding:0 9px 34px}.side-brand .mark{background:#1f7654;border:1px solid #ffffff25;border-radius:10px}.side-brand b{display:block;color:#fff;font-size:13px;letter-spacing:1px}.side-brand small{display:block;color:#9fb3c5;font-size:10px;letter-spacing:2px;margin-top:2px}
+.side-label{font-size:9px;letter-spacing:1.5px;color:#8097aa;font-weight:800;padding:0 12px;margin:8px 0 9px}
+.side-link{width:100%;border:0;background:transparent;color:#c0ceda;text-align:left;padding:12px;border-radius:8px;display:flex;align-items:center;gap:12px;font:600 12px Inter,Arial;cursor:pointer;margin:2px 0;transition:.15s}
+.side-link span{width:20px;text-align:center;font-size:17px;color:#9fb5c7}.side-link:hover,.side-link.active{background:#ffffff12;color:#fff}.side-link.active{box-shadow:inset 3px 0 #42a477}.side-link.active span{color:#63c18f}
+.side-spacer{flex:1}.side-status{display:flex;align-items:center;gap:10px;border:1px solid #ffffff1c;border-radius:8px;padding:11px;margin:12px 2px 17px}.side-status i,.head-pill i{width:7px;height:7px;border-radius:50%;background:#48bd82;display:inline-block;box-shadow:0 0 0 4px #48bd8220}.side-status b{display:block;font-size:11px;color:#fff}.side-status small{display:block;font-size:10px;color:#91a7b9;margin-top:2px}.side-foot{font-size:8px;line-height:1.8;letter-spacing:1px;color:#71899d;padding:0 10px}
+.app-main{width:calc(100% - 244px);margin-left:244px;min-width:0}.app-main header{background:#fff;border-bottom:1px solid #e3e9ef}.app-main .head{max-width:none;padding:0 34px;height:66px}.mobile-brand{display:none}.head-context{width:100%;display:flex;align-items:center;justify-content:space-between}.crumb{font-size:10px;letter-spacing:1.2px;color:#8b99a8;font-weight:800}.crumb b{color:#c4a15b;margin:0 8px}.head-pill{display:flex;align-items:center;gap:9px;background:#f5faf7;border:1px solid #dfede4;color:#47745a;border-radius:20px;padding:7px 11px;font-size:10px;font-weight:700}
+.app-main main{max-width:1350px;padding:0 34px;margin:32px auto 50px}.welcome{align-items:center;margin-bottom:25px}.welcome h1{font-size:31px;letter-spacing:-.7px;margin-top:7px}.welcome p{font-size:13px}.eyebrow{font-size:9px;letter-spacing:1.7px}.hero-btn{padding:12px 17px;box-shadow:0 5px 13px #23745125}.hero-btn span{font-size:16px;margin-right:6px}
+.stats{gap:13px;margin-bottom:18px}.stat{border-radius:10px;padding:17px 18px;box-shadow:0 4px 14px #172f4507}.stat-top{display:flex;justify-content:space-between;align-items:center}.stat small{font-size:9px;letter-spacing:1px}.stat strong{font-size:30px;margin:7px 0 0}.stat em{font-size:10px}.stat-icon{width:29px;height:29px;border-radius:8px;background:#edf2f7;color:#41617e;display:grid;place-items:center;font-size:15px}.stat-icon.green{background:#eaf5ef;color:#237451}.stat-icon.gold{background:#f8f2e7;color:#a78342}
+.workspace{grid-template-columns:1.15fr .85fr;gap:15px}.panel{border-radius:10px;padding:20px;box-shadow:0 4px 16px #172f4507}.panel-head{align-items:flex-start;margin-bottom:17px}.section-kicker{font-size:8px;letter-spacing:1.4px;color:#a1844e;font-weight:800;margin-bottom:5px}.panel h2{font-size:15px}.muted{font-size:10px;margin-top:4px}.text-link{border:0;background:none;color:#237451;font-weight:700;font-size:10px;cursor:pointer;white-space:nowrap;padding:5px}.text-link span{font-size:15px;margin-left:4px}
+.hierarchy{gap:7px}.rank{padding:10px;border-radius:7px;background:#fbfcfd}.rank-no{width:27px;height:27px;font-size:10px}.rank-name{font-size:11px}.rank-count{font-size:10px}
+.quick{gap:8px}.action{padding:11px;border-radius:8px;gap:11px}.action-icon{width:34px;height:34px;font-size:16px}.action b{font-size:11px}.action small{font-size:10px}.chev{font-size:18px}
+.dashboard-note{margin-top:15px;background:#edf5f0;border:1px solid #dcebe1;color:#577365;padding:12px 14px;border-radius:8px;display:flex;align-items:center;gap:10px;font-size:10px}.dashboard-note b{color:#285c40}.note-icon{width:22px;height:22px;border-radius:50%;background:#d9ebdf;color:#237451;display:grid;place-items:center;font-weight:800;flex:none}
+.app-main footer{max-width:1350px;padding:0 34px 22px;font-size:9px;letter-spacing:.5px}
+@media(max-width:900px){.sidebar{width:205px}.app-main{width:calc(100% - 205px);margin-left:205px}.app-main main{padding:0 22px}.app-main .head{padding:0 22px}.stats{grid-template-columns:repeat(2,1fr)}.workspace{grid-template-columns:1fr}}
+@media(max-width:650px){.sidebar{display:none}.app-main{width:100%;margin-left:0}.app-main .head{height:60px;padding:0 16px}.mobile-brand{display:flex;align-items:center;gap:9px}.mobile-brand .mark{width:36px;height:36px;font-size:13px}.mobile-brand b{display:block;color:var(--navy);font-size:11px;letter-spacing:.4px}.mobile-brand small{display:block;color:var(--muted);font-size:9px}.head-context{justify-content:flex-end}.crumb{display:none}.head-pill{font-size:9px;padding:6px 9px}.app-main main{padding:0 15px;margin-top:23px}.welcome{align-items:flex-start;gap:14px}.welcome h1{font-size:27px}.welcome p{font-size:12px}.hero-btn{white-space:nowrap;padding:10px 12px;font-size:10px}.stats{gap:9px}.stat{padding:13px}.stat strong{font-size:25px}.workspace{gap:12px}.panel{padding:15px}.app-main footer{padding:0 15px 18px;flex-direction:column;gap:4px}}
+</style>
 
 <div class="overlay" id="memberModal" role="dialog" aria-modal="true" aria-labelledby="formTitle"><section class="modal"><div class="modal-head"><div><h2 id="formTitle">Ongeza kiongozi / mwanachama</h2><p>Jaza taarifa za mtu na nafasi yake kwenye uongozi.</p></div><button class="close" data-close aria-label="Funga">×</button></div><div class="modal-body">
 <form id="contactForm"><input type="hidden" id="editId"><div class="form-grid">
