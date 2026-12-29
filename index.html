@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="sw">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>BUJINGWA LEAVERS 2026 | Orodha ya Wanachama</title>
+  <style>
+    :root{color-scheme:dark;--bg:#0b1220;--panel:#121d30;--panel2:#18263c;--line:#263750;--text:#edf3fb;--muted:#9aabc1;--accent:#e7b85c;--danger:#f07178}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#1b2b43 0,#0b1220 55%);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--text);min-height:100vh}
+    .wrap{width:min(980px,calc(100% - 28px));margin:34px auto 60px}.top{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-bottom:24px}.brand{display:flex;align-items:center;gap:13px}.logo{width:48px;height:48px;border-radius:15px;background:linear-gradient(135deg,#f3d58d,#b77b2b);display:grid;place-items:center;color:#172033;font-weight:900;font-size:19px}.eyebrow{font-size:11px;letter-spacing:2px;color:var(--accent);font-weight:800}.h1{font-size:clamp(22px,4vw,30px);font-weight:850;letter-spacing:-.7px;margin:2px 0}.sub{color:var(--muted);font-size:13px}.stats{display:flex;gap:10px}.stat{background:#142238;border:1px solid var(--line);border-radius:14px;padding:10px 15px;text-align:center;min-width:94px}.stat b{display:block;font-size:21px}.stat span{font-size:11px;color:var(--muted)}
+    .layout{display:grid;grid-template-columns:330px 1fr;gap:18px}.panel{background:rgba(18,29,48,.94);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 18px 50px #0002}.panel h2{font-size:17px;margin:0 0 15px}.field{margin:12px 0}.field label{display:block;font-size:12px;color:var(--muted);margin-bottom:6px}.field input,.search{width:100%;border:1px solid #30435e;background:#0c1728;color:var(--text);border-radius:10px;padding:12px 13px;font:inherit;outline:none}.field input:focus,.search:focus{border-color:var(--accent);box-shadow:0 0 0 3px #e7b85c22}.btn{border:0;border-radius:10px;padding:11px 14px;font:700 13px system-ui;cursor:pointer}.primary{background:var(--accent);color:#172033;width:100%}.secondary{background:#20324b;color:var(--text);border:1px solid #344963}.danger{background:#3b202b;color:#ffb0b4;border:1px solid #693442}.actions{display:flex;gap:8px;flex-wrap:wrap}.hint{font-size:11px;color:var(--muted);margin-top:12px}.toolbar{display:flex;gap:10px;align-items:center;margin-bottom:14px}.toolbar .search{flex:1}.count{white-space:nowrap;color:var(--muted);font-size:12px}.list{display:grid;gap:9px}.contact{display:flex;align-items:center;gap:12px;padding:12px;background:#101c2e;border:1px solid #25364e;border-radius:13px}.avatar{width:40px;height:40px;border-radius:12px;background:#273b55;color:#f1d08b;display:grid;place-items:center;font-weight:800;flex:none}.details{min-width:0;flex:1}.name{font-weight:750;overflow-wrap:anywhere}.phone{font-size:13px;color:var(--muted)}.contact .actions{justify-content:flex-end}.small{padding:7px 10px;font-size:11px}.empty{text-align:center;padding:40px 15px;color:var(--muted);border:1px dashed #344963;border-radius:14px}.notice{margin-top:18px;padding:12px 14px;border-radius:12px;background:#17263a;border:1px solid #2c415c;color:#b9c8da;font-size:12px}.notice strong{color:#f0d18f}
+    @media(max-width:720px){.wrap{margin-top:20px}.top{align-items:flex-start;flex-direction:column}.stats{width:100%}.stat{flex:1}.layout{grid-template-columns:1fr}.panel{padding:16px}.toolbar{flex-wrap:wrap}.toolbar .search{min-width:100%}.contact{align-items:flex-start;flex-wrap:wrap}.contact .actions{width:100%;padding-left:52px}}
+  </style>
+</head>
+<body>
+<main class="wrap">
+  <header class="top">
+    <div class="brand"><div class="logo">BL</div><div><div class="eyebrow">BUJINGWA LEAVERS 2026</div><div class="h1">Daftari la Wanachama</div><div class="sub">Hifadhi majina na namba za simu kwa urahisi.</div></div></div>
+    <div class="stats"><div class="stat"><b id="total">0</b><span>WANACHAMA</span></div><div class="stat"><b>LOCAL</b><span>HIFADHI</span></div></div>
+  </header>
+  <section class="layout">
+    <section class="panel">
+      <h2 id="formTitle">Ongeza mwanachama</h2>
+      <form id="contactForm">
+        <input type="hidden" id="editId">
+        <div class="field"><label for="name">Jina kamili</label><input id="name" maxlength="100" placeholder="Mfano: Juma Ally" required></div>
+        <div class="field"><label for="phone">Namba ya simu</label><input id="phone" type="tel" maxlength="30" placeholder="Mfano: 07XXXXXXXX" required></div>
+        <button class="btn primary" id="saveBtn" type="submit">Hifadhi mwanachama</button>
+        <div class="actions" style="margin-top:9px"><button class="btn secondary" id="cancelBtn" type="button" style="display:none">Ghairi uhariri</button></div>
+      </form>
+      <div class="notice"><strong>Faragha:</strong> Taarifa zinahifadhiwa kwenye browser hii pekee kupitia Local Storage. Hazitumwi kwenye server.</div>
+    </section>
+    <section class="panel">
+      <div class="toolbar"><input class="search" id="search" placeholder="Tafuta jina au namba..."><span class="count" id="shown">0 imeonyeshwa</span></div>
+      <div class="actions" style="margin-bottom:14px"><button class="btn primary" id="exportBtn" type="button" style="width:auto">Pakua contacts zote (.vcf)</button><button class="btn secondary" id="backupBtn" type="button">Backup JSON</button></div>
+      <div class="list" id="list"></div>
+    </section>
+  </section>
+  <p class="hint">BUJINGWA LEAVERS 2026 · Taarifa zako zinabaki kwenye kifaa na browser unayotumia.</p>
+</main>
+<script>
+(() => {
+  const KEY = 'bujingwa_leavers_2026_contacts_v1';
+  const $ = id => document.getElementById(id);
+  let contacts = load();
+  function load(){ try { const v=JSON.parse(localStorage.getItem(KEY)||'[]'); return Array.isArray(v)?v:[]; } catch { return []; } }
+  function persist(){ localStorage.setItem(KEY,JSON.stringify(contacts)); render(); }
+  function safe(s){ return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+  function render(){
+    const q=$('search').value.trim().toLowerCase();
+    const rows=contacts.filter(c=>(c.name+' '+c.phone).toLowerCase().includes(q)).sort((a,b)=>a.name.localeCompare(b.name,'sw'));
+    $('total').textContent=contacts.length; $('shown').textContent=rows.length+' imeonyeshwa';
+    $('list').innerHTML=rows.length?rows.map(c=>'<article class="contact"><div class="avatar">'+safe((c.name.trim()[0]||'?').toUpperCase())+'</div><div class="details"><div class="name">'+safe(c.name)+'</div><div class="phone">'+safe(c.phone)+'</div></div><div class="actions"><button class="btn secondary small" data-edit="'+c.id+'">Hariri</button><button class="btn danger small" data-delete="'+c.id+'">Futa</button></div></article>').join(''):'<div class="empty">Hakuna mwanachama aliyehifadhiwa bado.</div>';
+  }
+  function reset(){ $('contactForm').reset(); $('editId').value=''; $('formTitle').textContent='Ongeza mwanachama'; $('saveBtn').textContent='Hifadhi mwanachama'; $('cancelBtn').style.display='none'; }
+  $('contactForm').addEventListener('submit',e=>{
+    e.preventDefault(); const name=$('name').value.trim(),phone=$('phone').value.trim(),id=$('editId').value;
+    if(!name||!phone)return;
+    if(contacts.some(c=>c.phone.replace(/\s+/g,'')===phone.replace(/\s+/g,'')&&String(c.id)!==id)){alert('Namba hii tayari ipo kwenye orodha.');return;}
+    if(id){const c=contacts.find(x=>String(x.id)===id);if(c){c.name=name;c.phone=phone;}}
+    else contacts.push({id:Date.now().toString(36)+Math.random().toString(36).slice(2,7),name,phone});
+    persist();reset();
+  });
+  $('list').addEventListener('click',e=>{
+    const edit=e.target.closest('[data-edit]'),del=e.target.closest('[data-delete]');
+    if(edit){const c=contacts.find(x=>x.id===edit.dataset.edit);if(!c)return;$('editId').value=c.id;$('name').value=c.name;$('phone').value=c.phone;$('formTitle').textContent='Hariri mwanachama';$('saveBtn').textContent='Hifadhi mabadiliko';$('cancelBtn').style.display='inline-block';$('name').focus();}
+    if(del){const c=contacts.find(x=>x.id===del.dataset.delete);if(c&&confirm('Una uhakika unataka kufuta '+c.name+'?')){contacts=contacts.filter(x=>x.id!==c.id);persist();if($('editId').value===c.id)reset();}}
+  });
+  $('cancelBtn').addEventListener('click',reset);$('search').addEventListener('input',render);
+  function vcfEscape(s){return String(s).replace(/\\/g,'\\\\').replace(/\n/g,'\\n').replace(/,/g,'\\,').replace(/;/g,'\\;');}
+  $('exportBtn').addEventListener('click',()=>{
+    if(!contacts.length){alert('Bado hakuna contacts za kupakua.');return;}
+    const body=contacts.map(c=>'BEGIN:VCARD\r\nVERSION:3.0\r\nFN:'+vcfEscape(c.name)+'\r\nTEL;TYPE=CELL:'+vcfEscape(c.phone)+'\r\nEND:VCARD').join('\r\n');
+    const blob=new Blob([body+'\r\n'],{type:'text/vcard;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');
+    a.href=url;a.download='Bujingwa-Leavers-2026-Contacts.vcf';document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url);
+  });
+  $('backupBtn').addEventListener('click',()=>{
+    if(!contacts.length){alert('Hakuna taarifa za kufanya backup.');return;}
+    const blob=new Blob([JSON.stringify(contacts,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');
+    a.href=url;a.download='Bujingwa-Leavers-2026-Backup.json';document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url);
+  });
+  render();
+})();
+</script>
+</body>
+</html>
