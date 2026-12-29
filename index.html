@@ -93,6 +93,7 @@ function applyTheme(theme){document.body.classList.toggle('light',theme==='light
 let savedTheme='dark';try{savedTheme=localStorage.getItem(themeKey)||'dark'}catch{}
 applyTheme(savedTheme);
 const themeBtn=$('themeToggle');if(themeBtn)themeBtn.addEventListener('click',()=>{const next=document.body.classList.contains('light')?'dark':'light';try{localStorage.setItem(themeKey,next)}catch{}applyTheme(next)});
+const homeSearch=$('homeSearch');if(homeSearch)homeSearch.addEventListener('input',()=>{const q=homeSearch.value.trim().toLowerCase();document.querySelectorAll('#homeTools .tool-row').forEach(row=>{row.hidden=!row.textContent.toLowerCase().includes(q)})});
 render();
 })();
 </script>
