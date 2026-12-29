@@ -1,146 +1,91 @@
 <!doctype html>
 <html lang="sw">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#12345a">
-  <title>BUJINGWA LEAVERS 2026 | Orodha ya Wanachama</title>
-  <style>
-:root{color-scheme:light;--navy:#12345a;--navy2:#1b466f;--green:#24734b;--gold:#c6a04a;--bg:#f2f5f8;--panel:#fff;--line:#d8e0e8;--text:#263746;--muted:#647587;--danger:#a52b35}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);font:15px/1.55 Arial,Helvetica,sans-serif;color:var(--text);min-height:100vh}
-.govbar{background:var(--navy);color:#fff;padding:8px 16px;font-size:12px;letter-spacing:.2px}
-.govbar-inner,.head-inner,.nav-inner,.wrap{width:min(1120px,calc(100% - 32px));margin:auto}
-.govbar-inner{display:flex;justify-content:space-between;gap:12px}
-.masthead{background:#fff;border-bottom:4px solid var(--gold)}
-.head-inner{display:flex;align-items:center;gap:16px;padding:20px 0}
-.logo{width:66px;height:66px;border:2px solid var(--green);border-radius:50%;display:grid;place-items:center;color:var(--green);font-weight:800;font-size:21px;flex:none}
-.brand-text .eyebrow{font-size:12px;color:var(--green);font-weight:700;letter-spacing:1.2px;text-transform:uppercase}
-.h1{font-size:clamp(21px,3.2vw,29px);line-height:1.2;font-weight:700;color:var(--navy);margin:3px 0}
-.sub{font-size:14px;color:var(--muted)}
-.navbar{background:var(--green);color:#fff}
-.nav-inner{padding:10px 0;font-size:13px;font-weight:700;letter-spacing:.3px}
-.wrap{margin:26px auto 48px}
-.page-intro{margin-bottom:20px}
-.breadcrumb{font-size:12px;color:var(--muted);margin-bottom:7px}
-.page-title{font-size:22px;color:var(--navy);font-weight:700;margin:0}
-.page-desc{color:var(--muted);font-size:14px;margin:4px 0 0}
-.top{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-bottom:0}
-.stats{display:flex;gap:10px}
-.stat{background:#fff;border:1px solid var(--line);border-top:3px solid var(--green);padding:10px 16px;min-width:112px;text-align:center}
-.stat b{display:block;font-size:22px;color:var(--navy)}
-.stat span{font-size:10px;color:var(--muted);font-weight:700;letter-spacing:.6px}
-.layout{display:grid;grid-template-columns:340px 1fr;gap:18px;align-items:start}
-.panel{background:var(--panel);border:1px solid var(--line);border-radius:3px;padding:21px;box-shadow:0 2px 8px #14283d0b}
-.panel h2{font-size:17px;color:var(--navy);margin:0 0 16px;padding-bottom:11px;border-bottom:1px solid var(--line)}
-.field{margin:13px 0}
-.field label{display:block;font-size:13px;color:#394d60;font-weight:700;margin-bottom:6px}
-.field input,.field select,.search{width:100%;border:1px solid #cbd5df;background:#fff;color:var(--text);border-radius:3px;padding:11px 12px;font:inherit;outline:none}
-.field input:focus,.field select:focus,.search:focus{border-color:var(--green);box-shadow:0 0 0 2px #24734b19}
-.btn{border:1px solid transparent;border-radius:3px;padding:10px 14px;font:700 13px Arial,sans-serif;cursor:pointer}
-.primary{background:var(--green);color:#fff;width:100%}
-.primary:hover{background:#1b5d3b}
-.secondary{background:#fff;color:var(--navy);border-color:#b9c7d4}
-.secondary:hover{background:#f1f5f8}
-.danger{background:#fff;color:var(--danger);border-color:#d9b8bb}
-.actions{display:flex;gap:8px;flex-wrap:wrap}
-.hint{font-size:12px;color:var(--muted);margin-top:20px;border-top:1px solid var(--line);padding-top:12px}
-.toolbar{display:flex;gap:10px;align-items:center;margin-bottom:12px}
-.toolbar .search{flex:1}
-.count{white-space:nowrap;color:var(--muted);font-size:12px}
-.list{display:grid;gap:8px}
-.contact{display:flex;align-items:center;gap:12px;padding:12px;background:#fff;border:1px solid var(--line);border-left:3px solid #cbd8e2;border-radius:2px}
-.avatar{width:39px;height:39px;border-radius:50%;background:#eaf1ed;color:var(--green);display:grid;place-items:center;font-weight:700;flex:none}
-.details{min-width:0;flex:1}
-.name{font-weight:700;color:var(--navy);overflow-wrap:anywhere}
-.phone{font-size:13px;color:var(--muted)}
-.contact .actions{justify-content:flex-end}
-.small{padding:7px 10px;font-size:11px}
-.empty{text-align:center;padding:38px 15px;color:var(--muted);border:1px dashed #cbd5df;background:#fafcfd}
-.notice{margin-top:17px;padding:12px 13px;background:#f3f7f4;border:1px solid #d3e2d8;border-left:3px solid var(--green);color:#4b5d53;font-size:12px}
-.notice strong{color:var(--green)}
-.panel-heading-note{font-size:12px;color:var(--muted);margin:-8px 0 14px}
-.footer{background:var(--navy);color:#dbe5ee;padding:17px 16px;font-size:12px;text-align:center}
-@media(max-width:760px){.govbar-inner{flex-direction:column;gap:2px}.head-inner{padding:15px 0;gap:12px}.logo{width:54px;height:54px}.stats{width:100%}.stat{flex:1;min-width:0}.top{align-items:stretch;flex-direction:column}.layout{grid-template-columns:1fr}.panel{padding:16px}.toolbar{flex-wrap:wrap}.toolbar .search{min-width:100%}.contact{align-items:flex-start;flex-wrap:wrap}.contact .actions{width:100%;padding-left:51px}.wrap{margin-top:20px}}
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#102b46">
+<title>Leadership Organizer | Mfumo wa Usimamizi wa Uongozi</title>
+<style>
+:root{color-scheme:light;--navy:#102b46;--blue:#1e466b;--green:#237451;--gold:#c5a15b;--bg:#f3f6f9;--paper:#fff;--line:#dce4eb;--ink:#23384b;--muted:#718092;--red:#a8323d;--shadow:0 18px 55px #102b461c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font:15px/1.5 Inter,Arial,sans-serif;color:var(--ink);min-height:100vh}
+.topline{height:5px;background:linear-gradient(90deg,var(--green) 0 35%,var(--gold) 35% 45%,var(--navy) 45%)}
+header{background:#fff;border-bottom:1px solid var(--line)}.head{max-width:1180px;margin:auto;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:13px}.mark{width:48px;height:48px;border-radius:12px;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:800;font-size:17px;letter-spacing:1px}.brand b{display:block;color:var(--navy);font-size:18px;letter-spacing:.5px}.brand small{color:var(--muted);font-size:12px}.head-right{font-size:12px;color:var(--muted);text-align:right}
+main{max-width:1180px;margin:34px auto 60px;padding:0 24px}.welcome{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:25px}.eyebrow{color:var(--green);font-size:11px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}.welcome h1{margin:5px 0;color:var(--navy);font-size:clamp(25px,4vw,34px);line-height:1.15}.welcome p{margin:7px 0 0;color:var(--muted);max-width:650px}.date-chip{background:#fff;border:1px solid var(--line);padding:9px 13px;border-radius:8px;color:var(--muted);font-size:12px;white-space:nowrap}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:22px}.stat{background:#fff;border:1px solid var(--line);border-radius:10px;padding:17px 18px;box-shadow:0 3px 12px #102b4608}.stat small{color:var(--muted);font-weight:700;font-size:11px;letter-spacing:.6px}.stat strong{display:block;font-size:28px;color:var(--navy);margin-top:4px}.stat em{font-style:normal;color:var(--green);font-size:11px}
+.workspace{display:grid;grid-template-columns:1.25fr .75fr;gap:18px}.panel{background:#fff;border:1px solid var(--line);border-radius:11px;padding:21px;box-shadow:0 3px 14px #102b4608}.panel-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}.panel h2{font-size:16px;color:var(--navy);margin:0}.muted{font-size:12px;color:var(--muted)}
+.hierarchy{display:grid;gap:9px}.rank{display:flex;align-items:center;gap:12px;padding:11px 12px;border:1px solid var(--line);border-radius:8px;background:#fbfcfd}.rank-no{width:30px;height:30px;border-radius:8px;background:#edf3f0;color:var(--green);display:grid;place-items:center;font-weight:800;font-size:12px}.rank-name{font-weight:700;color:var(--navy);flex:1}.rank-count{font-size:12px;color:var(--muted);background:#f0f3f6;padding:4px 8px;border-radius:20px}
+.quick{display:grid;gap:10px}.action{display:flex;align-items:center;gap:13px;text-align:left;width:100%;border:1px solid var(--line);background:#fff;border-radius:9px;padding:14px;cursor:pointer;color:var(--ink);transition:.15s}.action:hover{border-color:#9bb8aa;background:#f8fbf9;transform:translateY(-1px)}.action-icon{width:38px;height:38px;border-radius:9px;background:#edf4f0;color:var(--green);display:grid;place-items:center;font-size:18px;flex:none}.action b{display:block;color:var(--navy);font-size:13px}.action small{color:var(--muted);font-size:11px}.chev{margin-left:auto;color:#8b9aa8;font-size:20px}
+.btn{border:1px solid transparent;border-radius:7px;padding:10px 14px;font-weight:700;font-size:12px;cursor:pointer}.primary{background:var(--green);color:#fff}.primary:hover{background:#195d3e}.secondary{background:#fff;border-color:var(--line);color:var(--navy)}.danger{background:#fff;border-color:#e5c7ca;color:var(--red)}.small{padding:7px 10px;font-size:11px}
+footer{max-width:1180px;margin:auto;padding:0 24px 25px;color:var(--muted);font-size:11px;display:flex;justify-content:space-between;gap:12px}
+.overlay{position:fixed;inset:0;background:#0b1d30a8;display:none;align-items:center;justify-content:center;padding:18px;z-index:20;backdrop-filter:blur(3px)}.overlay.show{display:flex}.modal{width:min(720px,100%);max-height:min(88vh,850px);overflow:auto;background:#fff;border-radius:13px;box-shadow:var(--shadow);animation:rise .18s ease}.modal.wide{width:min(900px,100%)}@keyframes rise{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+.modal-head{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);padding:17px 21px;display:flex;align-items:center;justify-content:space-between;gap:12px;z-index:2}.modal-head h2{font-size:17px;color:var(--navy);margin:0}.modal-head p{margin:3px 0 0;font-size:11px;color:var(--muted)}.close{border:0;background:#f0f3f6;color:var(--navy);width:34px;height:34px;border-radius:8px;font-size:20px;cursor:pointer}.modal-body{padding:21px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}.field{margin:0 0 14px}.field.full{grid-column:1/-1}.field label{display:block;font-size:12px;font-weight:700;color:#405469;margin-bottom:6px}.field input,.field select,.search{width:100%;padding:11px 12px;border:1px solid #cdd8e2;border-radius:7px;font:inherit;color:var(--ink);outline:none;background:#fff}.field input:focus,.field select:focus,.search:focus{border-color:var(--green);box-shadow:0 0 0 3px #23745117}.modal-actions{display:flex;justify-content:flex-end;gap:8px;padding-top:8px}.toolbar{display:flex;gap:10px;margin-bottom:14px}.toolbar .search{flex:1}.toolbar select{border:1px solid #cdd8e2;border-radius:7px;padding:10px;color:var(--ink);background:#fff}.list{display:grid;gap:8px}.contact{display:flex;align-items:center;gap:11px;padding:11px;border:1px solid var(--line);border-radius:8px}.avatar{width:37px;height:37px;border-radius:9px;background:#edf4f0;color:var(--green);display:grid;place-items:center;font-weight:800;flex:none}.details{min-width:0;flex:1}.name{font-weight:700;color:var(--navy);overflow-wrap:anywhere}.phone{font-size:12px;color:var(--muted)}.contact .actions{display:flex;gap:6px}.empty{text-align:center;padding:35px 12px;color:var(--muted);border:1px dashed var(--line);border-radius:8px}.notice{padding:12px;background:#f3f8f5;border:1px solid #d9e8df;border-radius:8px;color:#53685c;font-size:12px;margin-top:12px}.tool-card{padding:16px;border:1px solid var(--line);border-radius:9px;margin-bottom:10px}.tool-card b{color:var(--navy);display:block}.tool-card p{color:var(--muted);font-size:12px;margin:4px 0 12px}
+@media(max-width:760px){.head{padding:14px 17px}.head-right{display:none}main{padding:0 16px;margin-top:24px}.welcome{align-items:flex-start;flex-direction:column}.stats{grid-template-columns:repeat(2,1fr);gap:9px}.stat{padding:13px}.stat strong{font-size:24px}.workspace{grid-template-columns:1fr}.panel{padding:16px}footer{padding:0 16px 20px;flex-direction:column}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.toolbar{flex-direction:column}.contact{flex-wrap:wrap}.contact .actions{width:100%;padding-left:48px}.modal-body{padding:16px}.modal-head{padding:14px 16px}}
 </style>
 </head>
 <body>
-<div class="govbar"><div class="govbar-inner"><span>JAMHURI YA MUUNGANO WA TANZANIA</span><span>BUJINGWA LEAVERS 2026</span></div></div>
-<header class="masthead"><div class="head-inner"><div class="logo" aria-label="Alama ya Bujingwa">BL</div><div class="brand-text"><div class="eyebrow">BUJINGWA LEAVERS 2026</div><div class="h1">DAFTARI LA WANACHAMA</div><div class="sub">Mfumo wa usajili na utunzaji wa taarifa za wanachama wa jamii</div></div></div></header>
-<div class="navbar"><div class="nav-inner">UKURASA WA WANACHAMA&nbsp;&nbsp; | &nbsp;&nbsp;TAARIFA ZA UONGOZI</div></div>
-<main class="wrap">
-  <section class="page-intro"><div class="breadcrumb">Mwanzo / Daftari la Wanachama</div><div class="top"><div><h1 class="page-title">Usimamizi wa Wanachama</h1><p class="page-desc">Sajili, tafuta na panga taarifa za wanachama pamoja na nafasi zao za uongozi.</p></div>
-    <div class="stats"><div class="stat"><b id="total">0</b><span>JUMLA YA WANACHAMA</span></div><div class="stat"><b>2026</b><span>MWAKA</span></div></div>
-  </div></section>
-  <section class="layout">
-    <section class="panel">
-      <h2 id="formTitle">Usajili wa Mwanachama</h2>
-      <p class="panel-heading-note">Jaza taarifa zinazohitajika hapa chini.</p>
-      <form id="contactForm">
-        <input type="hidden" id="editId">
-        <div class="field"><label for="name">Jina kamili</label><input id="name" maxlength="100" placeholder="Mfano: Juma Ally" required></div>
-        <div class="field"><label for="phone">Namba ya simu</label><input id="phone" type="tel" maxlength="30" placeholder="Mfano: 07XXXXXXXX" required></div>
-        <div class="field"><label for="role">Cheo cha mwanachama</label><input id="role" maxlength="70" placeholder="Mfano: Mwenyekiti, Katibu, Mjumbe..." value="Mwanachama"></div>
-        <div class="field"><label for="level">Ngazi ya uongozi</label><select id="level"><option value="1">1 · Mwenyekiti</option><option value="2">2 · Makamu wa Mwenyekiti</option><option value="3">3 · Katibu</option><option value="4">4 · Katibu Msaidizi</option><option value="5">5 · Mweka Hazina</option><option value="6">6 · Kamati / Viongozi wengine</option><option value="99" selected>99 · Mwanachama</option></select></div>
-        <button class="btn primary" id="saveBtn" type="submit">Hifadhi taarifa</button>
-        <div class="actions" style="margin-top:9px"><button class="btn secondary" id="cancelBtn" type="button" style="display:none">Ghairi uhariri</button></div>
-      </form>
-      <div class="notice"><strong>Faragha ya taarifa:</strong> Taarifa zinahifadhiwa kwenye browser hii pekee kupitia Local Storage. Hazitumwi kwenye server.</div>
-    </section>
-    <section class="panel">
-      <h2>Orodha ya Wanachama</h2>
-      <div class="toolbar"><input class="search" id="search" placeholder="Tafuta kwa jina, namba au cheo..."><span class="count" id="shown">0 imeonyeshwa</span></div>
-      <div class="field" style="margin-top:0"><label for="sort">Panga orodha kwa</label><select id="sort"><option value="leadership">Ngazi za uongozi (juu kwenda chini)</option><option value="name">Majina (A–Z)</option></select></div>
-      <div class="actions" style="margin-bottom:14px"><button class="btn primary" id="exportBtn" type="button" style="width:auto">Pakua contacts (.vcf)</button><button class="btn secondary" id="backupBtn" type="button">Pakua nakala rudufu (JSON)</button></div>
-      <div class="list" id="list"></div>
-    </section>
-  </section>
-  <p class="hint">BUJINGWA LEAVERS 2026 · Mfumo wa ndani wa kutunza taarifa za wanachama.</p>
+<div class="topline"></div>
+<header><div class="head"><div class="brand"><div class="mark">LO</div><div><b>LEADERSHIP ORGANIZER</b><small>Leadership &amp; Administration Workspace</small></div></div><div class="head-right">MFUMO WA KURATIBU UONGOZI<br><strong style="color:var(--green)">CONTROL PANEL</strong></div></div></header>
+<main>
+<section class="welcome"><div><div class="eyebrow">ADMINISTRATION / OVERVIEW</div><h1>Leadership Dashboard</h1><p>Sehemu kuu ya kusimamia muundo wa uongozi, majukumu na taarifa za viongozi na wanachama.</p></div><div class="date-chip">● Mfumo uko tayari</div></section>
+<section class="stats">
+<div class="stat"><small>JUMLA YA WANACHAMA</small><strong id="total">0</strong><em>Rekodi zote</em></div>
+<div class="stat"><small>VIONGOZI WAKUU</small><strong id="leaders">0</strong><em>Ngazi 1–5</em></div>
+<div class="stat"><small>WENGINE / KAMATI</small><strong id="committee">0</strong><em>Ngazi ya 6</em></div>
+<div class="stat"><small>WANACHAMA</small><strong id="members">0</strong><em>Ngazi ya kawaida</em></div>
+</section>
+<section class="workspace">
+<div class="panel"><div class="panel-head"><div><h2>Muundo wa Uongozi</h2><div class="muted">Muhtasari wa nafasi na idadi ya waliopangiwa</div></div><button class="btn secondary" data-open="directoryModal">Orodha nzima</button></div><div class="hierarchy" id="hierarchy"></div></div>
+<div class="panel"><div class="panel-head"><div><h2>Quick Actions</h2><div class="muted">Chagua huduma unayotaka kufungua</div></div></div><div class="quick">
+<button class="action" data-open="memberModal"><span class="action-icon">＋</span><span><b>Ongeza kiongozi / mwanachama</b><small>Fungua fomu ya usajili</small></span><span class="chev">›</span></button>
+<button class="action" data-open="directoryModal"><span class="action-icon">☷</span><span><b>Simamia orodha</b><small>Tafuta, hariri au futa rekodi</small></span><span class="chev">›</span></button>
+<button class="action" data-open="toolsModal"><span class="action-icon">⇩</span><span><b>Export &amp; Backup</b><small>Pakua contacts au nakala rudufu</small></span><span class="chev">›</span></button>
+<button class="action" data-open="infoModal"><span class="action-icon">ⓘ</span><span><b>Maelezo ya mfumo</b><small>Jinsi taarifa zinavyohifadhiwa</small></span><span class="chev">›</span></button>
+</div></div>
+</section>
 </main>
-<footer class="footer">BUJINGWA LEAVERS 2026 &nbsp; | &nbsp; Daftari la Wanachama</footer>
+<footer><span>LEADERSHIP ORGANIZER · MANAGEMENT WORKSPACE</span><span>Muundo wa uongozi na usimamizi wa taarifa</span></footer>
+
+<div class="overlay" id="memberModal" role="dialog" aria-modal="true" aria-labelledby="formTitle"><section class="modal"><div class="modal-head"><div><h2 id="formTitle">Ongeza kiongozi / mwanachama</h2><p>Jaza taarifa za mtu na nafasi yake kwenye uongozi.</p></div><button class="close" data-close aria-label="Funga">×</button></div><div class="modal-body">
+<form id="contactForm"><input type="hidden" id="editId"><div class="form-grid">
+<div class="field"><label for="name">Jina kamili</label><input id="name" maxlength="100" placeholder="Mfano: Juma Ally" required></div>
+<div class="field"><label for="phone">Namba ya simu</label><input id="phone" type="tel" maxlength="30" placeholder="07XXXXXXXX" required></div>
+<div class="field"><label for="role">Cheo / Jukumu</label><input id="role" maxlength="70" placeholder="Mfano: Mwenyekiti" value="Mwanachama"></div>
+<div class="field"><label for="level">Ngazi ya uongozi</label><select id="level"><option value="1">1 · Mwenyekiti</option><option value="2">2 · Makamu wa Mwenyekiti</option><option value="3">3 · Katibu</option><option value="4">4 · Katibu Msaidizi</option><option value="5">5 · Mweka Hazina</option><option value="6">6 · Kamati / Viongozi wengine</option><option value="99" selected>99 · Mwanachama</option></select></div>
+</div><div class="modal-actions"><button class="btn secondary" type="button" data-close>Ghairi</button><button class="btn primary" id="saveBtn" type="submit">Hifadhi taarifa</button></div></form>
+</div></section></div>
+
+<div class="overlay" id="directoryModal" role="dialog" aria-modal="true" aria-labelledby="directoryTitle"><section class="modal wide"><div class="modal-head"><div><h2 id="directoryTitle">Member Directory</h2><p>Orodha ya viongozi na wanachama wote waliosajiliwa.</p></div><button class="close" data-close aria-label="Funga">×</button></div><div class="modal-body">
+<div class="toolbar"><input class="search" id="search" placeholder="Tafuta jina, simu au cheo..."><select id="sort" aria-label="Panga orodha"><option value="leadership">Ngazi za uongozi</option><option value="name">Majina A–Z</option></select></div><div class="muted" id="shown" style="margin-bottom:10px">0 imeonyeshwa</div><div class="list" id="list"></div>
+</div></section></div>
+
+<div class="overlay" id="toolsModal" role="dialog" aria-modal="true"><section class="modal"><div class="modal-head"><div><h2>Export &amp; Backup Center</h2><p>Pakua taarifa zako kwa matumizi au hifadhi ya ziada.</p></div><button class="close" data-close aria-label="Funga">×</button></div><div class="modal-body">
+<div class="tool-card"><b>Export contacts (.VCF)</b><p>Pakua majina na namba za simu ili uweze kuziingiza kwenye contacts za simu.</p><button class="btn primary" id="exportBtn">Pakua contacts</button></div>
+<div class="tool-card"><b>Backup data (.JSON)</b><p>Pakua nakala ya taarifa zote zilizohifadhiwa kwenye mfumo huu.</p><button class="btn secondary" id="backupBtn">Pakua nakala rudufu</button></div>
+<div class="notice">Ni vizuri kupakua backup mara kwa mara ili kuwa na nakala ya taarifa zako.</div>
+</div></section></div>
+<div class="overlay" id="infoModal" role="dialog" aria-modal="true"><section class="modal"><div class="modal-head"><div><h2>System Information</h2><p>Maelezo muhimu kuhusu matumizi ya mfumo.</p></div><button class="close" data-close aria-label="Funga">×</button></div><div class="modal-body"><div class="tool-card"><b>Hifadhi ya taarifa</b><p>Taarifa zinahifadhiwa kwenye browser hii pekee kupitia Local Storage. Hazitumwi kwenye server wala kusawazishwa kati ya vifaa.</p></div><div class="tool-card"><b>Usalama wa taarifa</b><p>Usifute browser data kabla ya kupakua nakala rudufu. Ukibadilisha simu au browser, tumia backup uliyoipakua kama rejea.</p></div><div class="tool-card"><b>Uwezo wa mfumo</b><p>Unaweza kusajili watu, kuweka cheo na ngazi ya uongozi, kutafuta, kupanga, kuhariri, kufuta na ku-export contacts.</p></div></div></section></div>
+
 <script>
-(() => {
-  const KEY = 'bujingwa_leavers_2026_contacts_v1';
-  const $ = id => document.getElementById(id);
-  let contacts = load();
-  function load(){ try { const v=JSON.parse(localStorage.getItem(KEY)||'[]'); return Array.isArray(v)?v:[]; } catch { return []; } }
-  function persist(){ localStorage.setItem(KEY,JSON.stringify(contacts)); render(); }
-  function safe(s){ return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
-  function render(){
-    const q=$('search').value.trim().toLowerCase();
-    const rows=contacts.filter(c=>(c.name+' '+c.phone+' '+(c.role||'Mwanachama')).toLowerCase().includes(q)).sort((a,b)=>$('sort').value==='name'?a.name.localeCompare(b.name,'sw'):(Number(a.level??99)-Number(b.level??99))||a.name.localeCompare(b.name,'sw'));
-    $('total').textContent=contacts.length; $('shown').textContent=rows.length+' imeonyeshwa';
-    $('list').innerHTML=rows.length?rows.map(c=>'<article class="contact"><div class="avatar">'+safe((c.name.trim()[0]||'?').toUpperCase())+'</div><div class="details"><div class="name">'+safe(c.name)+'</div><div class="phone">'+safe(c.role||'Mwanachama')+' · '+safe(c.phone)+'</div></div><div class="actions"><button class="btn secondary small" data-edit="'+c.id+'">Hariri</button><button class="btn danger small" data-delete="'+c.id+'">Futa</button></div></article>').join(''):'<div class="empty">Hakuna mwanachama aliyehifadhiwa bado.</div>';
-  }
-  function reset(){ $('contactForm').reset(); $('role').value='Mwanachama'; $('level').value='99'; $('editId').value=''; $('formTitle').textContent='Ongeza mwanachama'; $('saveBtn').textContent='Hifadhi mwanachama'; $('cancelBtn').style.display='none'; }
-  $('contactForm').addEventListener('submit',e=>{
-    e.preventDefault(); const name=$('name').value.trim(),phone=$('phone').value.trim(),role=$('role').value.trim()||'Mwanachama',level=Number($('level').value),id=$('editId').value;
-    if(!name||!phone)return;
-    if(contacts.some(c=>c.phone.replace(/\s+/g,'')===phone.replace(/\s+/g,'')&&String(c.id)!==id)){alert('Namba hii tayari ipo kwenye orodha.');return;}
-    if(id){const c=contacts.find(x=>String(x.id)===id);if(c){c.name=name;c.phone=phone;c.role=role;c.level=level;}}
-    else contacts.push({id:Date.now().toString(36)+Math.random().toString(36).slice(2,7),name,phone,role,level});
-    persist();reset();
-  });
-  $('list').addEventListener('click',e=>{
-    const edit=e.target.closest('[data-edit]'),del=e.target.closest('[data-delete]');
-    if(edit){const c=contacts.find(x=>x.id===edit.dataset.edit);if(!c)return;$('editId').value=c.id;$('name').value=c.name;$('phone').value=c.phone;$('role').value=c.role||'Mwanachama';$('level').value=String(c.level??99);$('formTitle').textContent='Hariri mwanachama';$('saveBtn').textContent='Hifadhi mabadiliko';$('cancelBtn').style.display='inline-block';$('name').focus();}
-    if(del){const c=contacts.find(x=>x.id===del.dataset.delete);if(c&&confirm('Una uhakika unataka kufuta '+c.name+'?')){contacts=contacts.filter(x=>x.id!==c.id);persist();if($('editId').value===c.id)reset();}}
-  });
-  $('cancelBtn').addEventListener('click',reset);$('search').addEventListener('input',render);$('sort').addEventListener('change',render);
-  function vcfEscape(s){return String(s).replace(/\\/g,'\\\\').replace(/\n/g,'\\n').replace(/,/g,'\\,').replace(/;/g,'\\;');}
-  $('exportBtn').addEventListener('click',()=>{
-    if(!contacts.length){alert('Bado hakuna contacts za kupakua.');return;}
-    const body=contacts.map(c=>'BEGIN:VCARD\r\nVERSION:3.0\r\nFN:'+vcfEscape(c.name)+'\r\nTEL;TYPE=CELL:'+vcfEscape(c.phone)+'\r\nEND:VCARD').join('\r\n');
-    const blob=new Blob([body+'\r\n'],{type:'text/vcard;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');
-    a.href=url;a.download='Bujingwa-Leavers-2026-Contacts.vcf';document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url);
-  });
-  $('backupBtn').addEventListener('click',()=>{
-    if(!contacts.length){alert('Hakuna taarifa za kufanya backup.');return;}
-    const blob=new Blob([JSON.stringify(contacts,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');
-    a.href=url;a.download='Bujingwa-Leavers-2026-Backup.json';document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(url);
-  });
-  render();
+(()=>{const KEY='bujingwa_leavers_2026_contacts_v1';const $=id=>document.getElementById(id);let contacts=load();let lastModal=null;
+function load(){try{const v=JSON.parse(localStorage.getItem(KEY)||'[]');return Array.isArray(v)?v:[]}catch{return[]}}
+function persist(){localStorage.setItem(KEY,JSON.stringify(contacts));render()}
+function safe(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+const labels={1:'Mwenyekiti',2:'Makamu wa Mwenyekiti',3:'Katibu',4:'Katibu Msaidizi',5:'Mweka Hazina',6:'Kamati / Viongozi wengine',99:'Wanachama'};
+function render(){const leaders=contacts.filter(c=>Number(c.level??99)>=1&&Number(c.level??99)<=5).length;$('total').textContent=contacts.length;$('leaders').textContent=leaders;$('committee').textContent=contacts.filter(c=>Number(c.level??99)===6).length;$('members').textContent=contacts.filter(c=>Number(c.level??99)===99).length;
+$('hierarchy').innerHTML=[1,2,3,4,5,6,99].map(n=>'<div class="rank"><span class="rank-no">'+(n===99?'M':n)+'</span><span class="rank-name">'+labels[n]+'</span><span class="rank-count">'+contacts.filter(c=>Number(c.level??99)===n).length+' watu</span></div>').join('');
+const q=$('search').value.trim().toLowerCase();const rows=contacts.filter(c=>(c.name+' '+c.phone+' '+(c.role||'Mwanachama')).toLowerCase().includes(q)).sort((a,b)=>$('sort').value==='name'?a.name.localeCompare(b.name,'sw'):(Number(a.level??99)-Number(b.level??99))||a.name.localeCompare(b.name,'sw'));
+$('shown').textContent=rows.length+' kati ya '+contacts.length+' wameonyeshwa';$('list').innerHTML=rows.length?rows.map(c=>'<article class="contact"><div class="avatar">'+safe((c.name.trim()[0]||'?').toUpperCase())+'</div><div class="details"><div class="name">'+safe(c.name)+'</div><div class="phone">'+safe(c.role||'Mwanachama')+' · '+safe(c.phone)+'</div></div><div class="actions"><button class="btn secondary small" data-edit="'+safe(c.id)+'">Hariri</button><button class="btn danger small" data-delete="'+safe(c.id)+'">Futa</button></div></article>').join(''):'<div class="empty">Hakuna taarifa zinazolingana na utafutaji.</div>'}
+function open(id){document.querySelectorAll('.overlay').forEach(x=>x.classList.remove('show'));$(id).classList.add('show');lastModal=id;document.body.style.overflow='hidden';if(id==='directoryModal')$('search').focus()}
+function close(){document.querySelectorAll('.overlay').forEach(x=>x.classList.remove('show'));document.body.style.overflow='';lastModal=null}
+document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>open(b.dataset.open)));document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',close));document.querySelectorAll('.overlay').forEach(o=>o.addEventListener('click',e=>{if(e.target===o)close()}));document.addEventListener('keydown',e=>{if(e.key==='Escape'&&lastModal)close()});
+function reset(){ $('contactForm').reset();$('role').value='Mwanachama';$('level').value='99';$('editId').value='';$('formTitle').textContent='Ongeza kiongozi / mwanachama';$('saveBtn').textContent='Hifadhi taarifa'}
+$('contactForm').addEventListener('submit',e=>{e.preventDefault();const name=$('name').value.trim(),phone=$('phone').value.trim(),role=$('role').value.trim()||'Mwanachama',level=Number($('level').value),id=$('editId').value;if(!name||!phone)return;if(contacts.some(c=>c.phone.replace(/\s+/g,'')===phone.replace(/\s+/g,'')&&String(c.id)!==id)){alert('Namba hii tayari ipo kwenye orodha.');return}if(id){const c=contacts.find(x=>String(x.id)===id);if(c){Object.assign(c,{name,phone,role,level})}}else contacts.push({id:Date.now().toString(36)+Math.random().toString(36).slice(2,7),name,phone,role,level});persist();reset();close()});
+$('list').addEventListener('click',e=>{const edit=e.target.closest('[data-edit]'),del=e.target.closest('[data-delete]');if(edit){const c=contacts.find(x=>x.id===edit.dataset.edit);if(!c)return;$('editId').value=c.id;$('name').value=c.name;$('phone').value=c.phone;$('role').value=c.role||'Mwanachama';$('level').value=String(c.level??99);$('formTitle').textContent='Hariri taarifa';$('saveBtn').textContent='Hifadhi mabadiliko';open('memberModal');$('name').focus()}if(del){const c=contacts.find(x=>x.id===del.dataset.delete);if(c&&confirm('Una uhakika unataka kufuta '+c.name+'?')){contacts=contacts.filter(x=>x.id!==c.id);persist()}}});
+$('search').addEventListener('input',render);$('sort').addEventListener('change',render);
+function download(blob,name){const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+function vcfEscape(s){return String(s).replace(/\\/g,'\\\\').replace(/\n/g,'\\n').replace(/,/g,'\\,').replace(/;/g,'\\;')}
+$('exportBtn').addEventListener('click',()=>{if(!contacts.length){alert('Bado hakuna contacts za kupakua.');return}const body=contacts.map(c=>'BEGIN:VCARD\r\nVERSION:3.0\r\nFN:'+vcfEscape(c.name)+'\r\nTEL;TYPE=CELL:'+vcfEscape(c.phone)+'\r\nEND:VCARD').join('\r\n');download(new Blob([body+'\r\n'],{type:'text/vcard;charset=utf-8'}),'Leadership-Contacts.vcf')});
+$('backupBtn').addEventListener('click',()=>{if(!contacts.length){alert('Hakuna taarifa za kufanya backup.');return}download(new Blob([JSON.stringify(contacts,null,2)],{type:'application/json'}),'Leadership-Organizer-Backup.json')});
+render();
 })();
 </script>
-</body>
-</html>
+</body></html>
