@@ -87,34 +87,29 @@
     </div>
     <div class="admin-panel offer-admin">
       <div class="eyebrow">OFa</div>
-      <h2>Weka ofa</h2>
-      <p class="muted">Andika ujumbe mfupi wa ofa yako.</p>
-      <form id="offerForm">
-        <label class="offer-switch">
-          <input id="offerEnabled" type="checkbox"> Washa ofa</label>
-          <div class="field">
-            <label for="offerTitleInput">Kichwa cha ofa</label>
-            <input id="offerTitleInput" maxlength="90" placeholder="Mfano: Ofa ya Mwaka Mpya">
-          </div>
-          <div class="field">
-            <label for="offerMessageInput">Maelezo ya ofa</label>
-            <textarea id="offerMessageInput" maxlength="500" rows="3" placeholder="Mfano: Wallpaper za majina kwa bei maalum.">
-              </textarea>
-              </div>
-              <button class="btn" id="saveOfferBtn" type="submit">Hifadhi ofa</button>
-              </form>
-              <div class="status" id="offerStatus" role="status">
-              </div>
-              </div>
-              <form id="uploadForm">
-              <div class="field">
-              <label for="wallFiles">Chagua wallpapers (unaweza kuchagua nyingi)</label>
-              <input id="wallFiles" type="file" accept="image/jpeg,image/png,image/webp" multiple required>
-              <small class="muted">JPG, PNG au WEBP • kila picha isizidi 10 MB. Jina litatokana na jina la faili.</small>
-              </div>
-              <button class="btn" id="uploadBtn" type="submit">+ Upload wallpapers</button>
-              </form>
-              <div class="status" id="adminStatus" role="status">
+      <button class="btn secondary" id="toggleOfferForm" type="button">WEKA OFA</button>
+      <form id="offerForm" class="hidden">
+        <div class="field">
+          <label for="offerTitleInput">KICHWA CHA OFA</label>
+          <input id="offerTitleInput" maxlength="90" placeholder="Andika kichwa cha ofa" required>
+        </div>
+        <div class="field">
+          <label for="offerMessageInput">WEKA MAELEZO YA OFA</label>
+          <textarea id="offerMessageInput" maxlength="500" rows="3" placeholder="Andika maelezo ya ofa" required></textarea>
+        </div>
+        <button class="btn" id="saveOfferBtn" type="submit">HIFADHI OFA</button>
+      </form>
+      <div class="status" id="offerStatus" role="status"></div>
+    </div>
+    <form id="uploadForm">
+      <div class="field">
+        <label for="wallFiles">Chagua wallpapers (unaweza kuchagua nyingi)</label>
+        <input id="wallFiles" type="file" accept="image/jpeg,image/png,image/webp" multiple required>
+        <small class="muted">JPG, PNG au WEBP • kila picha isizidi 10 MB. Unaweza kubadilisha jina baada ya upload.</small>
+      </div>
+      <button class="btn" id="uploadBtn" type="submit">+ Upload wallpapers</button>
+    </form>
+    <div class="status" id="adminStatus" role="status"/> role="status">
               </div>
               <div class="admin-list" id="adminList">
               </div>
