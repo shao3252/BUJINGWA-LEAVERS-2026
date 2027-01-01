@@ -83,7 +83,6 @@ async function loadAdminOffer() {
   try {
     const result = await api("offer_public");
     const offer = result.offer || {};
-    document.getElementById("offerEnabled").checked = Boolean(offer.enabled);
     document.getElementById("offerTitleInput").value = offer.title || "";
     document.getElementById("offerMessageInput").value = offer.message || "";
   } catch (error) { status.textContent = error.message; }
