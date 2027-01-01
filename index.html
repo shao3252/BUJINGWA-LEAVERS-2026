@@ -28,6 +28,12 @@ header{height:72px;display:flex;align-items:center;border-bottom:1px solid #ffff
 <div id="site">
 <header><div class="wrap nav"><a class="brand" href="#">SHAO<span>.</span></a><a class="nav-link" href="#contact">WhatsApp ↗</a></div></header>
 <main>
+<section class="offer-strip wrap" id="offerBanner" hidden aria-live="polite">
+  <div class="offer-tag">OFA MAALUM</div>
+  <div class="offer-copy"><h2 id="offerTitle"></h2><p id="offerMessage"></p></div>
+  <a class="offer-wa" href="https://wa.me/255760178372?text=Habari%20naweza%20pata%20na%20mimi%20wallpaper%20ya%20jina%20langu%3F" target="_blank" rel="noopener">Ulizia WhatsApp ↗</a>
+</section>
+
 <section class="hero wrap"><div class="eyebrow">SHAO WALLPAPER STUDIO</div><h1>Jina lako.<br><span>Mtindo wako.</span></h1><p>Chagua mfano unaoupenda, kisha tuwasiliane.</p></section>
 <section class="gallery wrap" id="gallery" aria-label="Wallpapers za SHAO"></section>
 <p class="gallery-note" id="galleryNote">Mifano ya design • Majina yanaweza kubadilishwa</p>
@@ -132,9 +138,63 @@ async function api(action, data, method) {
   if (!response.ok) throw new Error(result.error || "Hitilafu imetokea.");
   return result;
 }
+function localDateTimeValue(value) {
+  if (!value) return "";
+  const date = new Date(value);
+  if (Number.isNaN(date.getTime())) return "";
+  const local = new Date(date.getTime() - date.getTimezoneOffset() * 60000);
+  return local.toISOString().slice(0,16);
+}
+function dateInputToIso(value) {
+  return value ? new Date(value).toISOString() : null;
+}
+async function loadPublicOffer() {
+  try {
+    const result = await api("offer_public");
+    const offer = result.offer;
+    if (!offer || !offer.enabled) return;
+    const now = Date.now();
+    if (offer.starts_at && now < Date.parse(offer.starts_at)) return;
+    if (offer.ends_at && now > Date.parse(offer.ends_at)) return;
+    document.getElementById("offerTitle").textContent = offer.title || "";
+    document.getElementById("offerMessage").textContent = offer.message || "";
+    document.getElementById("offerBanner").hidden = false;
+  } catch (error) { console.warn("Offer is unavailable", error); }
+}
+async function loadAdminOffer() {
+  const status = document.getElementById("offerStatus");
+  try {
+    const result = await api("offer_public");
+    const offer = result.offer || {};
+    document.getElementById("offerEnabled").checked = Boolean(offer.enabled);
+    document.getElementById("offerTitleInput").value = offer.title || "";
+    document.getElementById("offerMessageInput").value = offer.message || "";
+    document.getElementById("offerStart").value = localDateTimeValue(offer.starts_at);
+    document.getElementById("offerEnd").value = localDateTimeValue(offer.ends_at);
+  } catch (error) { status.textContent = error.message; }
+}
+document.getElementById("offerForm").addEventListener("submit", async function(event) {
+  event.preventDefault();
+  const button = document.getElementById("saveOfferBtn");
+  const status = document.getElementById("offerStatus");
+  button.disabled = true; status.textContent = "Inahifadhi...";
+  try {
+    await api("save_offer", {
+      enabled: document.getElementById("offerEnabled").checked,
+      title: document.getElementById("offerTitleInput").value,
+      message: document.getElementById("offerMessageInput").value,
+      starts_at: dateInputToIso(document.getElementById("offerStart").value),
+      ends_at: dateInputToIso(document.getElementById("offerEnd").value)
+    });
+    status.textContent = "OFA imehifadhiwa.";
+  } catch (error) { status.textContent = error.message; }
+  finally { button.disabled = false; }
+});
+
 function openDashboard() {
   loginPanel.classList.add("hidden"); dashboard.classList.remove("hidden");
   loadAdminWallpapers();
+  loadAdminOffer();
 }
 document.getElementById("loginForm").addEventListener("submit", async function(event) {
   event.preventDefault(); const button = document.getElementById("loginBtn");
@@ -211,8 +271,11 @@ async function loadAdminWallpapers() {
     }
   }
 }
+document.getElementById("gallery").addEventListener("contextmenu", function(event){ event.preventDefault(); });
+document.getElementById("gallery").addEventListener("dragstart", function(event){ event.preventDefault(); });
 showRoute();
 loadPublicWallpapers();
+loadPublicOffer();
 </script>
 </body>
 </html>
