@@ -8,4 +8,4 @@ A minimal business showcase for personalized name wallpapers.
 
 ## Live preview
 
-https://shao3252.github.io/BUJINGWA-LEAVERS-2026/
+https://shao3252.github.io/Shao/
