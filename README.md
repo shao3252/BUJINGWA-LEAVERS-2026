@@ -8,7 +8,9 @@ A simple, premium showcase for personalized name wallpapers.
 - Private Admin access using a Secret Code.
 - Upload multiple JPG, PNG, or WEBP wallpapers (up to 10 MB each).
 - Rename, hide, show, or delete uploaded wallpapers.
-- Simple offer banner managed from the Admin area.
+- Simple offer banner that can be switched on or off from the Admin area.
+- Full-size preview of each wallpaper, with a WhatsApp message that names the chosen design.
+- Optional watermark written into the image itself during upload.
 - WhatsApp contact with a pre-filled enquiry message.
 
 ## Live website

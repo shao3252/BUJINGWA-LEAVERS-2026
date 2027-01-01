@@ -15,6 +15,8 @@
     <meta name="twitter:description" content="Wallpapers za majina zilizotengenezwa kwa mtindo wako.">
     <meta name="twitter:image" content="https://i.ibb.co/DDLyKyMJ/photo-8410551544-5598-jpg.jpg">
     <title>SHAO — Name Wallpapers</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23101014'/%3E%3Ctext x='16' y='23' font-family='Arial' font-size='20' font-weight='900' text-anchor='middle' fill='%23b18aff'%3ES%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://jesxffjlgeqfdjnxzulj.supabase.co">
     <link rel="stylesheet" href="style.css">
   </head>
   <body>
@@ -46,7 +48,8 @@
     </section>
     <section class="gallery wrap" id="gallery" aria-label="Wallpapers za SHAO">
     </section>
-    <p class="gallery-note" id="galleryNote">Mifano ya design • Majina yanaweza kubadilishwa</p>
+    <p class="gallery-note" id="galleryNote" role="status">Mifano ya design • Majina yanaweza kubadilishwa</p>
+    <noscript><p class="gallery-note">Washa JavaScript ili kuona wallpapers.</p></noscript>
     <section class="contact" id="contact">
       <div class="wrap">
         <div class="eyebrow">TUWASILIANE</div>
@@ -92,11 +95,13 @@
         <h1>Wallpapers</h1>
         <p class="muted">Pakia, ficha au futa wallpapers.</p>
       </div>
-      <button class="btn secondary small" id="logoutBtn">Toka</button>
+      <button class="btn secondary small" id="logoutBtn" type="button">Toka</button>
     </div>
     <div class="admin-panel offer-admin">
-      <div class="eyebrow">OFa</div>
-      <button class="btn secondary" id="toggleOfferForm" type="button">WEKA OFA</button>
+      <div class="eyebrow">OFA</div>
+      <p class="muted" id="offerState"></p>
+      <button class="btn secondary" id="toggleOfferForm" type="button" aria-expanded="false" aria-controls="offerForm">WEKA OFA</button>
+      <button class="btn danger hidden" id="disableOfferBtn" type="button">ZIMA OFA</button>
       <form id="offerForm" class="hidden">
         <div class="field">
           <label for="offerTitleInput">KICHWA CHA OFA</label>
@@ -116,15 +121,27 @@
         <input id="wallFiles" type="file" accept="image/jpeg,image/png,image/webp" multiple required>
         <small class="muted">JPG, PNG au WEBP • kila picha isizidi 10 MB. Unaweza kubadilisha jina baada ya upload.</small>
       </div>
+      <label class="check">
+        <input id="watermark" type="checkbox">
+        <span>Weka watermark ndani ya picha kabla ya ku-upload</span>
+      </label>
       <button class="btn" id="uploadBtn" type="submit">+ Upload wallpapers</button>
     </form>
     <div class="status" id="adminStatus" role="status"></div>
-              <div class="admin-list" id="adminList">
-              </div>
-              </div>
-              </div>
-              </section>
-              <script src="app.js" defer>
-              </script>
-              </body>
-              </html>
+    <div class="admin-list" id="adminList"></div>
+  </div>
+  </div>
+</section>
+<dialog class="viewer" id="viewer" aria-labelledby="viewerName">
+  <button class="viewer-close" id="viewerClose" type="button" aria-label="Funga">×</button>
+  <figure class="viewer-figure">
+    <img id="viewerImage" alt="">
+  </figure>
+  <div class="viewer-foot">
+    <strong id="viewerName"></strong>
+    <a class="wa" id="viewerOrder" target="_blank" rel="noopener">Agiza WhatsApp ↗</a>
+  </div>
+</dialog>
+<script src="app.js" defer></script>
+</body>
+</html>
