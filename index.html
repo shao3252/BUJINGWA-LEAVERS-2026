@@ -87,7 +87,7 @@ function escapeHtml(value) {
 async function loadPublicWallpapers() {
   try {
     const response = await fetch(SUPABASE_URL + "/rest/v1/wallpapers?select=id,name,image_path&published=eq.true&order=created_at.desc", {
-      headers: { apikey: SUPABASE_PUBLIC_KEY }
+      headers: { apikey: SUPABASE_PUBLIC_KEY, Authorization: "Bearer " + SUPABASE_PUBLIC_KEY }
     });
     if (!response.ok) return;
     const items = await response.json();
