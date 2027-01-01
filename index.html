@@ -852,7 +852,7 @@ document.getElementById("uploadForm").addEventListener("submit", async function(
   const errors = [];
 
   for (const file of files) {
-    const name = file.name.replace(/\\.[^.]+$/, "").replace(/[_-]+/g, " ").trim() || "Wallpaper";
+    const name = file.name.replace(/\.[^.]+$/, "").replace(/[_-]+/g, " ").trim() || "Wallpaper";
     const form = new FormData();
 
     form.append("action", "upload");
