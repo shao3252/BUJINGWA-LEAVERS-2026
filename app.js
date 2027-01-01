@@ -88,6 +88,10 @@ async function loadAdminOffer() {
     document.getElementById("offerMessageInput").value = offer.message || "";
   } catch (error) { status.textContent = error.message; }
 }
+document.getElementById("toggleOfferForm").addEventListener("click", function() {
+  document.getElementById("offerForm").classList.toggle("hidden");
+});
+
 document.getElementById("offerForm").addEventListener("submit", async function(event) {
   event.preventDefault();
   const button = document.getElementById("saveOfferBtn");
@@ -95,13 +99,14 @@ document.getElementById("offerForm").addEventListener("submit", async function(e
   button.disabled = true; status.textContent = "Inahifadhi...";
   try {
     await api("save_offer", {
-      enabled: document.getElementById("offerEnabled").checked,
+      enabled: true,
       title: document.getElementById("offerTitleInput").value,
       message: document.getElementById("offerMessageInput").value,
       starts_at: null,
       ends_at: null
     });
     status.textContent = "OFA imehifadhiwa.";
+    document.getElementById("offerForm").classList.add("hidden");
   } catch (error) { status.textContent = error.message; }
   finally { button.disabled = false; }
 });
@@ -211,6 +216,37 @@ async function loadAdminWallpapers() {
       const state = document.createElement("small");
       state.textContent = item.published ? "Inaonekana kwa wageni" : "Imefichwa";
       meta.append(title,state);
+      const renameInput = document.createElement("input");
+      renameInput.className = "rename-input";
+      renameInput.type = "text";
+      renameInput.maxLength = 60;
+      renameInput.value = item.name;
+      renameInput.setAttribute("aria-label", "Jina jipya la wallpaper");
+      const renameButton = document.createElement("button");
+      renameButton.className = "btn secondary small";
+      renameButton.type = "button";
+      renameButton.textContent = "Badili jina";
+      renameButton.addEventListener("click", async function() {
+        const newName = renameInput.value.trim();
+        if (!newName) {
+          adminStatus.textContent = "Weka jina la wallpaper.";
+          return;
+        }
+        if (newName === item.name) {
+          adminStatus.textContent = "Jina halijabadilika.";
+          return;
+        }
+        renameButton.disabled = true;
+        try {
+          await api("rename", { id: item.id, name: newName });
+          adminStatus.textContent = "Jina la wallpaper limebadilishwa.";
+          await loadAdminWallpapers();
+        } catch (error) {
+          adminStatus.textContent = error.message;
+          renameButton.disabled = false;
+        }
+      });
+      meta.append(renameInput, renameButton);
       const actions = document.createElement("div");
       actions.className = "admin-actions";
       const toggle = document.createElement("button");
