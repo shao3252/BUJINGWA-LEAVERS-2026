@@ -1,59 +1,127 @@
 <!doctype html>
 <html lang="sw">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#101014">
-<meta name="description" content="SHAO — wallpapers za majina zilizotengenezwa kwa mtindo wako.">
-<title>SHAO — Name Wallpapers</title>
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<div id="site">
-<header><div class="wrap nav"><a class="brand" href="#">SHAO<span>.</span></a><a class="nav-link" href="#contact">WhatsApp ↗</a></div></header>
-<main>
-
-
-<section class="hero wrap"><div class="eyebrow">SHAO WALLPAPER STUDIO</div><h1>Jina lako.<br><span>Mtindo wako.</span></h1><p>Chagua mfano unaoupenda, kisha tuwasiliane.</p></section>
-<section class="offer-strip wrap" id="offerBanner" hidden aria-live="polite">
-  <div class="offer-tag">OFA MAALUM</div>
-  <div class="offer-copy"><h2 id="offerTitle"></h2><p id="offerMessage"></p></div>
-  <a class="offer-wa" href="https://wa.me/255760178372?text=Habari%20naweza%20pata%20na%20mimi%20wallpaper%20ya%20jina%20langu%3F" target="_blank" rel="noopener">Ulizia WhatsApp ↗</a>
-</section>
-<section class="gallery wrap" id="gallery" aria-label="Wallpapers za SHAO"></section>
-<p class="gallery-note" id="galleryNote">Mifano ya design • Majina yanaweza kubadilishwa</p>
-<section class="contact" id="contact"><div class="wrap"><div class="eyebrow">TUWASILIANE</div><h2>Unataka yako?</h2><p>Bonyeza hapa, tutengeneze wallpaper ya jina lako.</p><a class="wa" href="https://wa.me/255760178372?text=Habari%20naweza%20pata%20na%20mimi%20wallpaper%20ya%20jina%20langu%3F" target="_blank" rel="noopener">WhatsApp ↗</a></div></section>
-</main>
-<footer><div class="wrap foot"><span>© <span id="year"></span> SHAO</span><a class="admin-link" href="#admin">Admin</a></div></footer>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#101014">
+    <meta name="description" content="SHAO — wallpapers za majina zilizotengenezwa kwa mtindo wako.">
+    <title>SHAO — Name Wallpapers</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div id="site">
+      <header>
+        <div class="wrap nav">
+          <a class="brand" href="#">SHAO<span>.</span>
+        </a>
+        <a class="nav-link" href="#contact">WhatsApp ↗</a>
+      </div>
+    </header>
+    <main>
+      <section class="hero wrap">
+        <div class="eyebrow">SHAO WALLPAPER STUDIO</div>
+        <h1>Jina lako.<br>
+        <span>Mtindo wako.</span>
+      </h1>
+      <p>Chagua mfano unaoupenda, kisha tuwasiliane.</p>
+    </section>
+    <section class="offer-strip wrap" id="offerBanner" hidden aria-live="polite">
+      <div class="offer-tag">OFA MAALUM</div>
+      <div class="offer-copy">
+        <h2 id="offerTitle">
+        </h2>
+        <p id="offerMessage">
+        </p>
+      </div>
+      <a class="offer-wa" href="https://wa.me/255760178372?text=Habari%20naweza%20pata%20na%20mimi%20wallpaper%20ya%20jina%20langu%3F" target="_blank" rel="noopener">Ulizia WhatsApp ↗</a>
+    </section>
+    <section class="gallery wrap" id="gallery" aria-label="Wallpapers za SHAO">
+    </section>
+    <p class="gallery-note" id="galleryNote">Mifano ya design • Majina yanaweza kubadilishwa</p>
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="eyebrow">TUWASILIANE</div>
+        <h2>Unataka yako?</h2>
+        <p>Bonyeza hapa, tutengeneze wallpaper ya jina lako.</p>
+        <a class="wa" href="https://wa.me/255760178372?text=Habari%20naweza%20pata%20na%20mimi%20wallpaper%20ya%20jina%20langu%3F" target="_blank" rel="noopener">WhatsApp ↗</a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap foot">
+      <span>© <span id="year">
+      </span> SHAO</span>
+      <a class="admin-link" href="#admin">Admin</a>
+    </div>
+  </footer>
 </div>
 <section id="adminPage">
-<div class="admin-shell">
-<div class="admin-top"><a class="brand" href="#">SHAO<span>.</span></a><a class="nav-link" href="#">← Rudi site</a></div>
-<div class="admin-panel" id="loginPanel"><div class="eyebrow">PRIVATE ACCESS</div><h1>Admin Login</h1><p class="muted">Weka Secret Code kuendelea.</p><form id="loginForm"><div class="field"><label for="secretCode">Secret Code</label><input id="secretCode" type="password" autocomplete="current-password" required></div><button class="btn" id="loginBtn" type="submit">Ingia</button></form><div class="status" id="loginStatus" role="status"></div></div>
-<div class="admin-panel hidden" id="dashboard">
-<div class="admin-top"><div><div class="eyebrow">SHAO STUDIO</div><h1>Wallpapers</h1><p class="muted">Pakia, ficha au futa wallpapers.</p></div><button class="btn secondary small" id="logoutBtn">Toka</button></div>
-
-<div class="admin-panel offer-admin">
-  <div class="eyebrow">OFa</div><h2>Weka ofa</h2>
-  <p class="muted">Andika ujumbe mfupi wa ofa yako.</p>
-  <form id="offerForm">
-    <label class="offer-switch"><input id="offerEnabled" type="checkbox"> Washa ofa</label>
-    <div class="field"><label for="offerTitleInput">Kichwa cha ofa</label><input id="offerTitleInput" maxlength="90" placeholder="Mfano: Ofa ya Mwaka Mpya"></div>
-    <div class="field"><label for="offerMessageInput">Maelezo ya ofa</label><textarea id="offerMessageInput" maxlength="500" rows="3" placeholder="Mfano: Wallpaper za majina kwa bei maalum."></textarea></div>
-    <button class="btn" id="saveOfferBtn" type="submit">Hifadhi ofa</button>
-  </form>
-  <div class="status" id="offerStatus" role="status"></div>
-</div>
-
-<form id="uploadForm">
-<div class="field"><label for="wallFiles">Chagua wallpapers (unaweza kuchagua nyingi)</label><input id="wallFiles" type="file" accept="image/jpeg,image/png,image/webp" multiple required><small class="muted">JPG, PNG au WEBP • kila picha isizidi 10 MB. Jina litatokana na jina la faili.</small></div>
-<button class="btn" id="uploadBtn" type="submit">+ Upload wallpapers</button>
-</form>
-<div class="status" id="adminStatus" role="status"></div>
-<div class="admin-list" id="adminList"></div>
-</div>
-</div>
-</section>
-<script src="app.js" defer></script>
-</body>
-</html>
+  <div class="admin-shell">
+    <div class="admin-top">
+      <a class="brand" href="#">SHAO<span>.</span>
+    </a>
+    <a class="nav-link" href="#">← Rudi site</a>
+  </div>
+  <div class="admin-panel" id="loginPanel">
+    <div class="eyebrow">PRIVATE ACCESS</div>
+    <h1>Admin Login</h1>
+    <p class="muted">Weka Secret Code kuendelea.</p>
+    <form id="loginForm">
+      <div class="field">
+        <label for="secretCode">Secret Code</label>
+        <input id="secretCode" type="password" autocomplete="current-password" required>
+      </div>
+      <button class="btn" id="loginBtn" type="submit">Ingia</button>
+    </form>
+    <div class="status" id="loginStatus" role="status">
+    </div>
+  </div>
+  <div class="admin-panel hidden" id="dashboard">
+    <div class="admin-top">
+      <div>
+        <div class="eyebrow">SHAO STUDIO</div>
+        <h1>Wallpapers</h1>
+        <p class="muted">Pakia, ficha au futa wallpapers.</p>
+      </div>
+      <button class="btn secondary small" id="logoutBtn">Toka</button>
+    </div>
+    <div class="admin-panel offer-admin">
+      <div class="eyebrow">OFa</div>
+      <h2>Weka ofa</h2>
+      <p class="muted">Andika ujumbe mfupi wa ofa yako.</p>
+      <form id="offerForm">
+        <label class="offer-switch">
+          <input id="offerEnabled" type="checkbox"> Washa ofa</label>
+          <div class="field">
+            <label for="offerTitleInput">Kichwa cha ofa</label>
+            <input id="offerTitleInput" maxlength="90" placeholder="Mfano: Ofa ya Mwaka Mpya">
+          </div>
+          <div class="field">
+            <label for="offerMessageInput">Maelezo ya ofa</label>
+            <textarea id="offerMessageInput" maxlength="500" rows="3" placeholder="Mfano: Wallpaper za majina kwa bei maalum.">
+              </textarea>
+              </div>
+              <button class="btn" id="saveOfferBtn" type="submit">Hifadhi ofa</button>
+              </form>
+              <div class="status" id="offerStatus" role="status">
+              </div>
+              </div>
+              <form id="uploadForm">
+              <div class="field">
+              <label for="wallFiles">Chagua wallpapers (unaweza kuchagua nyingi)</label>
+              <input id="wallFiles" type="file" accept="image/jpeg,image/png,image/webp" multiple required>
+              <small class="muted">JPG, PNG au WEBP • kila picha isizidi 10 MB. Jina litatokana na jina la faili.</small>
+              </div>
+              <button class="btn" id="uploadBtn" type="submit">+ Upload wallpapers</button>
+              </form>
+              <div class="status" id="adminStatus" role="status">
+              </div>
+              <div class="admin-list" id="adminList">
+              </div>
+              </div>
+              </div>
+              </section>
+              <script src="app.js" defer>
+              </script>
+              </body>
+              </html>
