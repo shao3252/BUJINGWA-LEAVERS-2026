@@ -42,9 +42,12 @@ async function loadPublicWallpapers() {
       const link = document.createElement("a");
       link.className = "wall uploaded";
       link.href = "https://wa.me/255760178372?text=" + encodeURIComponent("Habari naweza pata na mimi wallpaper ya jina langu?");
-      link.target = "_blank"; link.rel = "noopener";
+      link.target = "_blank";
+      link.rel = "noopener";
       const img = document.createElement("img");
-      img.src = publicImage(item.image_path); img.alt = "Wallpaper ya " + item.name; img.loading = "lazy";
+      img.src = publicImage(item.image_path);
+      img.alt = "Wallpaper ya " + item.name;
+      img.loading = "lazy";
       const label = document.createElement("span"); label.className = "upload-name"; label.textContent = item.name;
       link.append(img,label); fragment.append(link);
     });
@@ -196,20 +199,31 @@ async function loadAdminWallpapers() {
     if (!items.length) { list.innerHTML = '<p class="muted">Bado huja-upload wallpaper.</p>'; return; }
     list.innerHTML = "";
     items.forEach(function(item) {
-      const row = document.createElement("div"); row.className = "admin-item";
-      const img = document.createElement("img"); img.src = publicImage(item.image_path); img.alt = "";
-      const meta = document.createElement("div"); meta.className = "meta";
-      const title = document.createElement("strong"); title.textContent = item.name;
-      const state = document.createElement("small"); state.textContent = item.published ? "Inaonekana kwa wageni" : "Imefichwa";
+      const row = document.createElement("div");
+      row.className = "admin-item";
+      const img = document.createElement("img");
+      img.src = publicImage(item.image_path);
+      img.alt = "";
+      const meta = document.createElement("div");
+      meta.className = "meta";
+      const title = document.createElement("strong");
+      title.textContent = item.name;
+      const state = document.createElement("small");
+      state.textContent = item.published ? "Inaonekana kwa wageni" : "Imefichwa";
       meta.append(title,state);
-      const actions = document.createElement("div"); actions.className = "admin-actions";
-      const toggle = document.createElement("button"); toggle.className = "btn secondary small"; toggle.textContent = item.published ? "Ficha" : "Onyesha";
+      const actions = document.createElement("div");
+      actions.className = "admin-actions";
+      const toggle = document.createElement("button");
+      toggle.className = "btn secondary small";
+      toggle.textContent = item.published ? "Ficha" : "Onyesha";
       toggle.addEventListener("click", async function(){
         toggle.disabled = true;
         try { await api("publish",{id:item.id,published:!item.published}); await loadAdminWallpapers(); }
         catch(error) { adminStatus.textContent = error.message; toggle.disabled = false; }
       });
-      const del = document.createElement("button"); del.className = "btn danger small"; del.textContent = "Futa";
+      const del = document.createElement("button");
+      del.className = "btn danger small";
+      del.textContent = "Futa";
       del.addEventListener("click", async function(){
         if (!confirm("Una uhakika unataka kufuta wallpaper hii?")) return;
         del.disabled = true;
