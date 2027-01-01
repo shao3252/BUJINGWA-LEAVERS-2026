@@ -110,7 +110,7 @@ async function loadPublicWallpapers() {
 async function api(action, data, method) {
   const response = await fetch(ADMIN_API, {
     method: "POST",
-    headers: Object.assign({"Content-Type":"application/json"}, adminToken ? {Authorization:"Bearer " + adminToken} : {}),
+    headers: Object.assign({"Content-Type":"application/json", apikey:SUPABASE_PUBLIC_KEY}, adminToken ? {Authorization:"Bearer " + adminToken} : {}),
     body: JSON.stringify(Object.assign({action:action}, data || {}))
   });
   const result = await response.json().catch(function(){return {};});
@@ -145,7 +145,7 @@ document.getElementById("uploadForm").addEventListener("submit", async function(
   form.append("action","upload"); form.append("name",document.getElementById("wallName").value); form.append("file",file);
   button.disabled = true; adminStatus.textContent = "Inapakia picha...";
   try {
-    const response = await fetch(ADMIN_API, {method:"POST",headers:{Authorization:"Bearer " + adminToken},body:form});
+    const response = await fetch(ADMIN_API, {method:"POST",headers:{apikey:SUPABASE_PUBLIC_KEY,Authorization:"Bearer " + adminToken},body:form});
     const result = await response.json().catch(function(){return {};});
     if (!response.ok) throw new Error(result.error || "Upload imeshindikana.");
     document.getElementById("uploadForm").reset();
